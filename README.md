@@ -34,7 +34,7 @@ A modern Personal Knowledge Management System with AI-powered search and intelli
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/mindvault.git
+git clone https://github.com/notsophielol/MindVault.git
 cd mindvault
 ```
 
@@ -130,4 +130,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-Built with ❤️ for knowledge workers and lifelong learners.
+Made with ❤️ by Sophie.
+
